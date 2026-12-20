@@ -1,7 +1,10 @@
 {
-  "builtAt": "2026-12-19T01:00:50.052Z",
+  "builtAt": "2026-12-20T00:29:43.848Z",
   "sourcesTotal": 16,
   "sourcesFailed": [
-    "VentureBeat AI"
+    "VentureBeat AI",
+    "Google News (生成AI)",
+    "Google News (LLM)",
+    "Google News (generative AI)"
   ]
 }
